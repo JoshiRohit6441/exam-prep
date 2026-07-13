@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary-600 to-primary-700 text-white px-4 py-2 rounded-xl font-semibold
+           hover:from-primary-700 hover:to-primary-800 transition-all shadow-sm hover:shadow-md
+           disabled:opacity-50 disabled:cursor-not-allowed disabled:shadow-none;
+  }
+  .btn-secondary {
+    @apply bg-white text-gray-700 border border-gray-200 px-4 py-2 rounded-xl font-medium
+           hover:bg-gray-50 hover:border-gray-300 transition-all shadow-sm;
+  }
+  .input-field {
+    @apply w-full px-4 py-2.5 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary-500/30
+           focus:border-primary-500 outline-none transition-all bg-white;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-gray-100/80 p-6;
+  }
+  .card-hover {
+    @apply card hover:shadow-md hover:border-primary-100 transition-all duration-200;
+  }
+  .stat-card {
+    @apply card relative overflow-hidden;
+  }
+  .page-header {
+    @apply mb-8;
+  }
+  .page-title {
+    @apply text-3xl font-bold text-navy-900 tracking-tight;
+  }
+  .page-subtitle {
+    @apply text-gray-500 mt-1;
+  }
+  .gradient-hero {
+    @apply bg-gradient-to-br from-navy-900 via-primary-900 to-primary-700 text-white rounded-2xl p-8;
+  }
+}
